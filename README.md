@@ -1,4 +1,4 @@
-
+A modern full-stack e-commerce platform built with Next.js, Tailwind CSS, Payload CMS, and Bun. The application promotes authentic Indian handicrafts through a responsive marketplace featuring product discovery, category filtering, shopping cart functionality, and artisan-focused storytelling.
 
 ## What technologies are used for this project?
 
